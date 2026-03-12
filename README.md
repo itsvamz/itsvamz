@@ -4,7 +4,7 @@
 
 **B.Tech CSE-AI @ IGDTUW '27 · Builder · Researcher · Mentor**
 
-*I build things that matter — from agentic AI platforms to fraud-detection systems to products used by thousands.*
+*I build things that matter from agentic AI platforms to fraud-detection systems to products used by thousands.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamika%20Mendiratta-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/vamika-mendiratta)
 [![LeetCode](https://img.shields.io/badge/LeetCode-itsvamz-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/itsvamz)
@@ -17,9 +17,9 @@
 ## 🚀 about me
 
 - 🧠 **AI/ML + Full-Stack** engineer with a bias for building real, production-grade products
-- 🏆 **LinkedIn CoachIn Hackathon Winner** — built [AVIRI](https://github.com/itsvamz/LinkedIn-Hack), an agentic recruitment platform, leading a team of 6
-- 🔬 **Research Intern @ IIITD TAV Lab** — deep learning for medical diagnosis, model explainability
-- 💡 **Founder of Super30** — mentoring 100+ B.Tech students across India in DSA & CS fundamentals
+- 🏆 **LinkedIn CoachIn Hackathon Winner** built [AVIRI](https://github.com/itsvamz/LinkedIn-Hack), an agentic recruitment platform, leading a team of 6
+- 🔬 **Research Intern @ IIITD TAV Lab** deep learning for medical diagnosis, model explainability
+- 💡 **Founder of Super30** mentoring 100+ B.Tech students across India in DSA & CS fundamentals
 - 🌐 Finalist @ Goldman Sachs · Morgan Stanley · UBS · Salesforce · Nutanix ($2K scholar, top 10 globally)
 
 ---
@@ -51,7 +51,7 @@
 
 | Project | What it does | Stack |
 |--------|-------------|-------|
-| [**AVIRI**](https://github.com/itsvamz/LinkedIn-Hack) 🏆 | Agentic AI recruitment platform — resumes become talking virtual agents with reel-like recruiter UI | MERN, AI, TypeScript |
+| [**AVIRI**](https://github.com/itsvamz/LinkedIn-Hack) 🏆 | Agentic AI recruitment platform resumes become talking virtual agents with reel-like recruiter UI | MERN, AI, TypeScript |
 | [**Bank Guardian**](https://github.com/itsvamz/Bank-Guardian) | Deadlock-free banking system simulating Banker's Algorithm across 1K+ processes | C++, OOP, Linux |
 | [**Samarthanam Web App**](https://github.com/itsvamz/Helping-Hands) | Volunteer Management System with 3 role-based access levels, 20+ pages & AI bot | Next.js, Flask, MongoDB |
 | [**Secure Transact**](https://github.com/itsvamz/Secure-Transact-AI-ML) | Fraud detection with 18+ ML algorithms, EDA on 50K+ samples | Python, Scikit-learn |
@@ -75,7 +75,7 @@
 ## 🏅 highlights
 
 ```
-🥇  LinkedIn CoachIn Hackathon — Winner (Team Lead)             | 2025
+🥇  LinkedIn CoachIn Hackathon — Winner (Team Lead)             | Top 1 / 18,000+
 💰  Nutanix Advancing Women in Tech Scholarship — $2,000        | Top 10 globally
 🚀  Salesforce FutureForce Accelerator — Finalist               | Top 120 / 5,000+
 🏦  UBS Campus India Hackathon — Finalist                       | Top 10 / 35,000+
