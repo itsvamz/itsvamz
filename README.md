@@ -59,8 +59,8 @@
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| [**Taskwright**](https://github.com/itsvamz/taskwright) 🏆 | AI coding task factory that generates fresh coding tasks from real codebases, creates hidden tests and validates each task through 7 fairness checks. | Python, LangGraph, Docker |
-| [**AVIRI**](https://github.com/itsvamz/LinkedIn-Hack) 🏆 | Agentic AI recruitment platform that turns resumes into talking virtual agents with a reel-like recruiter interface. | MERN, AI, TypeScript |
+| [**Taskwright**](https://github.com/itsvamz/taskwright) | AI coding task factory that generates fresh coding tasks from real codebases, creates hidden tests and validates each task through 7 fairness checks. | Python, LangGraph, Docker |
+| [**AVIRI**](https://github.com/itsvamz/LinkedIn-Hack) | Agentic AI recruitment platform that turns resumes into talking virtual agents with a reel-like recruiter interface. | MERN, AI, TypeScript |
 | [**Volt Vault**](https://volt-vault-tekion.vercel.app/) | Recent Tekion Tek-Qubit hackathon project. | Web Development |
 | [**Multi-Agent LLM Security**](https://github.com/itsvamz/Trusting-Multi-Agentic-LLMs) | Research on how interactions between individually safe AI agents can lead to collective security vulnerabilities. | AI Security, Multi-Agent Systems |
 | [**Monarch Interiors**](https://www.monarchinteriors.in) | Freelance website developed for an interior design and architecture brand. | Web Development |
