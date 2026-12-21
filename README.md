@@ -82,16 +82,16 @@
 
 ## 🏅 highlights
 
-```text
-🥇  LinkedIn CoachIn Hackathon — Winner (Team Lead)              | Top 1 / 18,000+
-💰  Nutanix Advancing Women in Tech Scholarship — $2,000         | Top 10 globally
-🚀  Salesforce FutureForce Accelerator — Finalist                | Top 120 / 5,000+
-🏦  UBS Campus India Hackathon — Finalist                        | Top 10 / 35,000+
-📊  Morgan Stanley Code to Give — Finalist                       | Top 143 / 40,000+
-💼  Goldman Sachs Possibilities Summit — Finalist                | Top 50 / 11,000+
-🔧  LeanIn Hackathon 5.0 — Best Beginner's Team Winner           | Microsoft Supported
-🏅  EightFoldAI Hackathon (IIT Kanpur) - Winner (Team Lead).     | Top 1 / 5,000+
-```
+| Organization | Achievement | Recognition |
+|:---:|:---|:---|
+| <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24"/> | **LinkedIn CoachIn Hackathon** — Winner (Team Lead) | Top 1 / 18,000+ |
+| <img src="https://cdn.simpleicons.org/nutanix/00A1E0" width="24"/> | **Nutanix Advancing Women in Tech Scholarship** — $2,000 | Top 10 globally |
+| <img src="https://cdn.simpleicons.org/salesforce/00A1E0" width="24"/> | **Salesforce FutureForce Accelerator** — Finalist | Top 120 / 5,000+ |
+| <img src="https://cdn.simpleicons.org/ubs/E60000" width="24"/> | **UBS Campus India Hackathon** — Finalist | Top 10 / 35,000+ |
+| <img src="https://cdn.simpleicons.org/morganstanley/777777" width="24"/> | **Morgan Stanley Code to Give** — Finalist | Top 143 / 40,000+ |
+| <img src="https://cdn.simpleicons.org/goldmansachs/6495ED" width="24"/> | **Goldman Sachs Possibilities Summit** — Finalist | Top 50 / 11,000+ |
+| <img src="https://cdn.simpleicons.org/microsoft/737373" width="24"/> | **LeanIn Hackathon 5.0** — Best Beginner's Team Winner | Microsoft Supported |
+| <img src="https://cdn.simpleicons.org/eightfold/7656D6" width="24"/> | **Eightfold AI Hackathon (IIT Kanpur)** — Winner (Team Lead) | Top 1 / 5,000+ |
 
 ---
 
