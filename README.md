@@ -81,18 +81,18 @@
 ---
 
 ## 🏅 highlights
+## 🏅 highlights
 
 | Organization | Achievement | Recognition |
 |:---:|:---|:---|
-| <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="24"/> | **LinkedIn CoachIn Hackathon** — Winner (Team Lead) | Top 1 / 18,000+ |
-| <img src="https://cdn.simpleicons.org/nutanix/00A1E0" width="24"/> | **Nutanix Advancing Women in Tech Scholarship** — $2,000 | Top 10 globally |
-| <img src="https://cdn.simpleicons.org/salesforce/00A1E0" width="24"/> | **Salesforce FutureForce Accelerator** — Finalist | Top 120 / 5,000+ |
-| <img src="https://cdn.simpleicons.org/ubs/E60000" width="24"/> | **UBS Campus India Hackathon** — Finalist | Top 10 / 35,000+ |
-| <img src="https://cdn.simpleicons.org/morganstanley/777777" width="24"/> | **Morgan Stanley Code to Give** — Finalist | Top 143 / 40,000+ |
-| <img src="https://cdn.simpleicons.org/goldmansachs/6495ED" width="24"/> | **Goldman Sachs Possibilities Summit** — Finalist | Top 50 / 11,000+ |
-| <img src="https://cdn.simpleicons.org/microsoft/737373" width="24"/> | **LeanIn Hackathon 5.0** — Best Beginner's Team Winner | Microsoft Supported |
-| <img src="https://cdn.simpleicons.org/eightfold/7656D6" width="24"/> | **Eightfold AI Hackathon (IIT Kanpur)** — Winner (Team Lead) | Top 1 / 5,000+ |
-
+| <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" height="28"/> | **LinkedIn CoachIn Hackathon** — Winner (Team Lead) | Top 1 / 18,000+ |
+| <img src="https://img.shields.io/badge/Nutanix-024DA1?style=flat&logo=nutanix&logoColor=white" height="28"/> | **Nutanix Advancing Women in Tech Scholarship** — $2,000 | Top 10 globally |
+| <img src="https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white" height="28"/> | **Salesforce FutureForce Accelerator** — Finalist | Top 120 / 5,000+ |
+| <img src="https://img.shields.io/badge/UBS-E60000?style=flat&logo=ubs&logoColor=white" height="28"/> | **UBS Campus India Hackathon** — Finalist | Top 10 / 35,000+ |
+| <img src="https://img.shields.io/badge/Morgan%20Stanley-0077A8?style=flat&logo=morganstanley&logoColor=white" height="28"/> | **Morgan Stanley Code to Give** — Finalist | Top 143 / 40,000+ |
+| <img src="https://img.shields.io/badge/Goldman%20Sachs-6495ED?style=flat&logo=goldmansachs&logoColor=white" height="28"/> | **Goldman Sachs Possibilities Summit** — Finalist | Top 50 / 11,000+ |
+| <img src="https://img.shields.io/badge/Microsoft-737373?style=flat&logo=microsoft&logoColor=white" height="28"/> | **LeanIn Hackathon 5.0** — Best Beginner's Team Winner | Microsoft Supported |
+| <img src="https://img.shields.io/badge/Eightfold%20AI-7656D6?style=flat&logoColor=white" height="28"/> | **Eightfold AI Hackathon (IIT Kanpur)** — Winner (Team Lead) | Top 1 / 5,000+ |
 ---
 
 ## 🌱 community
