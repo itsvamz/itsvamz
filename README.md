@@ -81,7 +81,6 @@
 ---
 
 ## 🏅 highlights
-## 🏅 highlights
 
 | Organization | Achievement | Recognition |
 |:---:|:---|:---|
